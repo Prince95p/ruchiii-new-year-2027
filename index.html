@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe4ef">
+<title>ruchiii-new-year-2027 | For Ruchiii ♡</title>
+<style>
+:root{--pink:#ff6fae;--deep:#b83270;--ink:#71334f;--cream:#fff9fc;--soft:#ffe4ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff5fa,#ffdce9 48%,#fff0f6);overflow-x:hidden}
+button{font:inherit}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.spark{position:absolute;color:#fff;opacity:.8;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.2;transform:scale(.6)}}
+main{position:relative;z-index:1}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px 18px;position:relative}
+.hero-card{width:min(720px,100%);padding:clamp(26px,6vw,58px) 22px;border:1px solid #fff;border-radius:32px;background:#ffffffb8;box-shadow:0 22px 70px #b8327020;backdrop-filter:blur(12px)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#c45b8a}
+h1{font-size:clamp(3.3rem,12vw,7rem);line-height:.9;margin:18px 0 16px;color:#c74782;font-weight:normal;text-shadow:2px 4px 0 #fff}
+h1 span{display:block;font-style:italic;font-size:.58em;color:#e67ca8;margin-top:13px}
+.sub{font-size:clamp(1rem,3vw,1.25rem);line-height:1.7;max-width:510px;margin:0 auto 26px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #f5b8d0;border-radius:99px;padding:10px 16px;background:#fff9;color:#ad4d7a;font:12px Arial,sans-serif}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{border:0;border-radius:99px;padding:14px 22px;background:linear-gradient(135deg,#f47eae,#d94d8b);color:white;box-shadow:0 8px 22px #d94d8b35;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn.alt{background:#fff;color:#bd5282;border:1px solid #f4bfd5;box-shadow:none}
+.scroll{position:absolute;bottom:20px;left:0;right:0;font:11px Arial,sans-serif;letter-spacing:.16em;color:#b96b8d}
+section{padding:80px 18px;display:flex;justify-content:center}
+.section-inner{width:min(760px,100%);text-align:center}
+.kicker{font:600 11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#cf6b98}
+h2{font-size:clamp(2.2rem,7vw,3.7rem);font-weight:normal;margin:12px 0 18px;color:#bd4d80}
+.intro{line-height:1.8;max-width:570px;margin:0 auto 30px}
+.letter-wrap{perspective:1000px;margin:30px auto 0;max-width:560px}
+.envelope{position:relative;min-height:300px;border-radius:18px;background:linear-gradient(145deg,#f9a9c8,#f27eac);box-shadow:0 18px 40px #b8327028;padding:18px;cursor:pointer;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#ffffff45 50%,transparent 50.5%),linear-gradient(-32deg,transparent 49.5%,#ffffff45 50%,transparent 50.5%);pointer-events:none}
+.flap{position:absolute;left:0;right:0;top:0;height:52%;background:#ffc2d8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:43%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#c84980;color:white;font-size:23px;box-shadow:0 4px 12px #8e2d5b44;transition:.4s}
+.paper{position:relative;z-index:2;background:#fffafc;border-radius:12px;padding:25px 22px;text-align:left;min-height:260px;transform:translateY(22px);transition:transform .8s;box-shadow:0 4px 16px #7a31521c}
+.paper h3{text-align:center;color:#c34d82;font-size:1.7rem;font-weight:normal;margin:5px 0 18px}
+.paper p{font-size:1.04rem;line-height:1.85;margin:0 0 12px}
+.signature{text-align:right;color:#c34d82;font-style:italic;font-size:1.2rem}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-30%) scale(.5)}
+.envelope.open .paper{transform:translateY(-8px)}
+.tap{font:12px Arial,sans-serif;color:#fff;margin-top:12px;position:relative;z-index:5}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.timebox{background:#fff9;border:1px solid #f5c3d7;border-radius:18px;padding:16px 18px;min-width:82px;box-shadow:0 8px 22px #b8327010}
+.timebox b{display:block;font-size:2rem;font-weight:normal;color:#c74782}
+.timebox small{font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#a65a7b}
+.surprise{border-radius:26px;background:linear-gradient(145deg,#fff,#ffe3ee);border:1px solid #fff;padding:34px 22px;box-shadow:0 15px 45px #b8327018}
+.hidden-message{display:none;animation:rise .9s ease both}
+.hidden-message.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.big-heart{font-size:3.2rem;animation:beat 1.2s infinite}
+@keyframes beat{50%{transform:scale(1.16)}}
+#fireworks{position:fixed;inset:0;pointer-events:none;z-index:10}
+footer{text-align:center;padding:35px 15px 55px;color:#b46a8a;font-size:13px}
+.music-note{font:12px Arial,sans-serif;color:#a85c7d;margin-top:12px}
+@media(max-width:480px){.hero-card{border-radius:24px}.timebox{min-width:68px;padding:12px 10px}.timebox b{font-size:1.6rem}.paper{padding:20px 17px}.envelope{min-height:320px}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<canvas id="fireworks"></canvas>
+<main>
+<section class="hero" id="home">
+ <div class="hero-card">
+  <div class="eyebrow">A little something, made with love</div>
+  <h1>Happy New Year<span>Ruchiii ♡</span></h1>
+  <p class="sub">A brand-new year, a thousand little moments waiting to happen, and one person I’m especially happy to have in my life.</p>
+  <div class="pill">✧ 2027 • A new chapter together ✧</div>
+  <div class="actions">
+   <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your letter 💌</button>
+   <button class="btn alt" id="musicBtn" onclick="toggleMusic()">♫ Play a little tune</button>
+  </div>
+  <div class="music-note" id="musicStatus">A tiny original melody is waiting for you.</div>
+ </div>
+ <div class="scroll">SCROLL FOR YOUR SURPRISE ↓</div>
+</section>
+<section id="letter">
+ <div class="section-inner">
+  <div class="kicker">Just for you</div>
+  <h2>A letter for Ruchiii</h2>
+  <p class="intro">There are some things that deserve more than a quick text. Tap the envelope and read this little note.</p>
+  <div class="letter-wrap">
+   <div class="envelope" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open the love letter">
+    <div class="paper">
+     <h3>Dear Ruchiii,</h3>
+     <p>HAPPY NEW YEAR, my dear Ruchiiiii 😸💞.</p>
+     <p>Thank you for making my ordinary year feel a little more special. I hope this new year brings you endless reason to smile, new memories to treasure, and all the happiness you deserve.</p>
+     <p>I don't know exactly what 2027 has planned, but I know I'd love to fill it with more laugh, silly moment, and sweet memories and time with you.</p>
+     <p>Keep being your lovely chirkut self. You make my world brighter and college life more beautiful just by being in it.</p>
+     <div class="signature">LOVE YOU A LOT !!! 💞</div>
+    </div>
+    <div class="flap"></div><div class="seal">♥</div>
+    <div class="tap">TAP THE ENVELOPE TO OPEN ♡</div>
+   </div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="section-inner">
+  <div class="kicker">The countdown to a fresh start</div>
+  <h2>Hello, 2027 ✨</h2>
+  <p class="intro">May the new year be gentle with you and full of beautiful surprises.</p>
+  <div class="countdown" aria-live="polite">
+   <div class="timebox"><b id="days">00</b><small>Days</small></div>
+   <div class="timebox"><b id="hours">00</b><small>Hours</small></div>
+   <div class="timebox"><b id="mins">00</b><small>Minutes</small></div>
+   <div class="timebox"><b id="secs">00</b><small>Seconds</small></div>
+  </div>
+  <button class="btn" onclick="launchFireworks()">Celebrate with fireworks 🎆</button>
+ </div>
+</section>
+<section id="surprise">
+ <div class="section-inner">
+  <div class="kicker">One last little thing</div>
+  <h2>Wait… there's more</h2>
+  <div class="surprise">
+   <div style="font-size:2rem">🎀 💗 ✨</div>
+   <p class="intro" style="margin:15px auto 22px">I saved one final message just for you. Ready?</p>
+   <button class="btn" id="surpriseBtn" onclick="revealSurprise()">Unlock your surprise ♡</button>
+   <div class="hidden-message" id="hiddenMessage">
+    <div class="big-heart">💖</div>
+    <h2 style="font-size:clamp(2rem,7vw,3rem)">My favourite part of 2026?</h2>
+    <p style="font-size:1.25rem;line-height:1.8">You, Ruchiii. Aagar tum na hoti tho maybe mari life thodi suuni suuni si rehti, but aap ne mari life me wildcard entry maar ke life ko aur exciting bana diya. Can't express how much I love you!! ❤️</p>
+    <p style="font-size:1.25rem;line-height:1.8">And my little wish for 2027: more memories, more laughter, and many more moments that become our favourites.</p>
+    <p style="font-size:1.5rem;color:#c74782">HERE'S TO US. HAPPY NEW YEAR! 🎉🎆</p>
+    <button class="btn alt" onclick="launchFireworks()">One more celebration 🎆</button>
+   </div>
+  </div>
+ </div>
+</section>
+<footer>Made with lots of love, just for Ruchiii ♡<br><span style="opacity:.7">A little page for a very special person.</span></footer>
+</main>
+<script>
+// Soft floating sparkles
+const starBox=document.getElementById('stars');
+for(let i=0;i<32;i++){const s=document.createElement('span');s.className='spark';s.textContent=['✦','♡','✧'][i%3];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(10+Math.random()*14)+'px';s.style.animationDelay=(Math.random()*3)+'s';starBox.appendChild(s)}
+function openLetter(){document.getElementById('envelope').classList.toggle('open')}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+function revealSurprise(){document.getElementById('hiddenMessage').classList.add('show');document.getElementById('surpriseBtn').style.display='none';launchFireworks(180)}
+function updateCountdown(){
+ const target=new Date(2027,0,1,0,0,0).getTime(),now=Date.now(),diff=target-now;
+ if(diff<=0){['days','hours','mins','secs'].forEach(id=>document.getElementById(id).textContent='00');document.querySelector('.countdown').insertAdjacentHTML('afterend','<p style="color:#c74782;font-size:1.2rem">Happy New Year 2027! 🎉</p>');clearInterval(clock);return}
+ document.getElementById('days').textContent=String(Math.floor(diff/86400000)).padStart(2,'0');
+ document.getElementById('hours').textContent=String(Math.floor(diff/3600000)%24).padStart(2,'0');
+ document.getElementById('mins').textContent=String(Math.floor(diff/60000)%60).padStart(2,'0');
+ document.getElementById('secs').textContent=String(Math.floor(diff/1000)%60).padStart(2,'0');
+}
+updateCountdown();const clock=setInterval(updateCountdown,1000);
+
+// Canvas fireworks
+const canvas=document.getElementById('fireworks'),ctx=canvas.getContext('2d');let particles=[],raf=null;
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+addEventListener('resize',resize);resize();
+function burst(x,y){const colors=['#ff5b9d','#ffd166','#fff','#d98bff','#ff9e80'];for(let i=0;i<65;i++){const a=Math.random()*Math.PI*2,sp=1.5+Math.random()*4.5;particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:55+Math.random()*25,color:colors[Math.floor(Math.random()*colors.length)],r:1.5+Math.random()*2})}}
+function frame(){ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.99;p.life--;ctx.globalAlpha=Math.max(0,p.life/75);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;if(particles.length)raf=requestAnimationFrame(frame);else{cancelAnimationFrame(raf);raf=null;ctx.clearRect(0,0,innerWidth,innerHeight)}}
+function launchFireworks(amount=4){for(let i=0;i<amount;i++){setTimeout(()=>{burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.15+Math.random()*.48));if(!raf)frame()},i*160)}}
+
+// Original, synthesized gentle melody. Browsers require a tap before audio can start.
+let audioCtx=null,playing=false,melodyTimer=null,noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+function playNote(){if(!audioCtx||!playing)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.075,audioCtx.currentTime+.04);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.48);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.5);noteIndex++}
+async function toggleMusic(){const btn=document.getElementById('musicBtn'),status=document.getElementById('musicStatus');if(!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)()}if(audioCtx.state==='suspended')await audioCtx.resume();playing=!playing;if(playing){playNote();melodyTimer=setInterval(playNote,520);btn.textContent='♫ Pause music';status.textContent='Playing a tiny original melody ♡'}else{clearInterval(melodyTimer);btn.textContent='♫ Play a little tune';status.textContent='Music paused — tap to play again.'}}
+</script>
+</body>
+</html>
